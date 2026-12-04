@@ -335,6 +335,13 @@
   .festive-badge{position:absolute;top:14px;left:14px;width:76px;height:76px;border-radius:50%;background:rgba(246,240,228,.94);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
   .festive-badge svg{width:58px;height:58px}
   @media (max-width:860px){.festive-card{grid-template-columns:1fr}.festive-art{order:-1}.festive-badge{width:64px;height:64px}.festive-badge svg{width:48px;height:48px}.festive h2{margin-top:10px}}
+  /* Festive popup */
+  .festive-modal-shell{position:relative;width:min(1020px,100%);max-height:92vh;display:flex}
+  .festive-modal-scroll{width:100%;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;padding:6px;border-radius:38px;padding-top:6px}
+  .festive-modal .festive-card{animation:none}
+  .festive-modal-close{position:absolute;top:16px;right:16px;z-index:6;width:42px;height:42px;border-radius:50%;background:rgba(246,240,228,.95);color:#16291d;display:grid;place-items:center;font-size:1rem;line-height:1;box-shadow:0 10px 26px rgba(0,0,0,.4);transition:background .2s var(--ease),transform .2s var(--ease)}
+  .festive-modal-close:hover{background:#fff;transform:scale(1.05)}
+  @media (max-width:560px){.festive-modal-close{top:12px;right:12px;width:38px;height:38px}.festive-modal-scroll{padding:4px;border-radius:28px}}
   /* Lightbox */
   .lightbox{position:fixed;inset:0;z-index:300;background:rgba(16,11,8,.94);display:none;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .25s var(--ease)}
   .lightbox.open{display:flex;opacity:1}
@@ -647,7 +654,7 @@
   </nav>
   <div class="mm-actions">
     <button class="btn btn-primary btn-block" data-open-quote>Get a free quote <span class="arrow">→</span></button>
-    <a class="btn btn-wa btn-block" id="mmWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">WhatsApp us</a>
+    <a class="btn btn-wa btn-block" id="mmWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">WhatsApp us</a>
   </div>
   <div class="mm-meta"><span data-bind="address">Harikrushna Park, Dhanori–Tingre Nagar Rd, Pune 411015</span><br><span data-bind="hours">Mon – Thu &amp; Sat · 10:00 AM – 9:00 PM</span></div>
 </div>
@@ -672,7 +679,7 @@
       <p class="lead" data-c="hero.lead">Sofas, curtains, mattresses and woodwork — made to measure in our own Pune workshop. Free home visit, factory-direct pricing, and a finish you will want to run your hands over.</p>
       <div class="hero-ctas">
         <button class="btn btn-primary" data-open-quote><span data-c="hero.primaryCta">Book a free home visit</span> <span class="arrow">→</span></button>
-        <a class="btn btn-ghost" id="heroWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">
+        <a class="btn btn-ghost" id="heroWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>
           <span data-c="hero.secondaryCta">WhatsApp us</span>
         </a>
@@ -745,7 +752,7 @@
     <div class="products-grid" id="productsGrid"></div>
     <div class="reveal" style="display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)">
       <p style="margin:0;font-size:.9rem;color:var(--muted)">Not sure what you need? Send us a photo of the space — we will tell you what will fit.</p>
-      <a class="btn btn-wa" id="productsWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">Send a photo on WhatsApp</a>
+      <a class="btn btn-wa" id="productsWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">Send a photo on WhatsApp</a>
     </div>
   </div>
 </section>
@@ -823,7 +830,7 @@
       </ul>
       <div class="quote-direct">
         <span>Prefer to chat?</span>
-        <a class="btn btn-wa" id="quoteWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">
+        <a class="btn btn-wa" id="quoteWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>
           WhatsApp us
         </a>
@@ -859,7 +866,7 @@
         <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></div>
         <h3>Got it — thank you.</h3>
         <p>Our team will call you within one working day. If you would rather chat now, tap below.</p>
-        <a class="btn btn-wa" id="quoteSuccessWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">Open WhatsApp</a>
+        <a class="btn btn-wa" id="quoteSuccessWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">Open WhatsApp</a>
       </div>
     </div>
   </div>
@@ -932,7 +939,7 @@
         <p class="lead">Thank you for a year of homes, sofas and small transformations. If a room is still waiting for the right piece, start with a free home visit — we bring the swatches to you.</p>
         <div class="festive-ctas">
           <button class="btn btn-light" data-open-quote>Book a free home visit <span class="arrow">→</span></button>
-          <a class="btn btn-festive" href="https://wa.me/919999999999" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn-festive" href="https://wa.me/919823128398" target="_blank" rel="noopener">WhatsApp us</a>
         </div>
         <p class="festive-note">Made to measure in Tingre Nagar, Pune · Since 1999</p>
       </div>
@@ -956,7 +963,7 @@
         <div class="contact-block">
           <h3>Call or WhatsApp</h3>
           <p><a id="contactPhone" href="tel:+919999999999" data-bind="phone">+91 99999 99999</a></p>
-          <p class="sub"><a id="contactWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">Message us on WhatsApp ↗</a></p>
+          <p class="sub"><a id="contactWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">Message us on WhatsApp ↗</a></p>
         </div>
         <div class="contact-block">
           <h3>Email</h3>
@@ -978,7 +985,7 @@
             <a id="socInsta" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a>
             <a id="socFB" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
             <a id="socYT" href="#" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.7 4 12 4 12 4s-6.7 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2C5.3 20 12 20 12 20s6.7 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><polygon points="9.8 15.5 15.5 12 9.8 8.5 9.8 15.5"/></svg></a>
-            <a id="socWA" href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg></a>
+            <a id="socWA" href="https://wa.me/919823128398" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg></a>
           </div>
         </div>
       </div>
@@ -1020,7 +1027,7 @@
         <ul>
           <li><a id="footPhone" href="tel:+919999999999" data-bind="phone">+91 99999 99999</a></li>
           <li><a id="footEmail" href="mailto:info@otlastudio.com" data-bind="email">info@otlastudio.com</a></li>
-          <li><a id="footWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">WhatsApp us</a></li>
+          <li><a id="footWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">WhatsApp us</a></li>
           <li><a href="#contact">Tingre Nagar, Pune 411015</a></li>
         </ul>
       </div>
@@ -1034,13 +1041,13 @@
   </div>
 </footer>
 
-<a class="wa-float" id="waFloat" href="https://wa.me/919999999999?text=Hi%20Mumbai%20Furnishings!%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+<a class="wa-float" id="waFloat" href="https://wa.me/919823128398?text=Hi%20Mumbai%20Furnishings!%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>
 </a>
 
 <div class="sticky-bar" aria-label="Quick actions">
   <a class="sb-call" id="stickyCall" href="tel:+919999999999"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>Call</a>
-  <a class="sb-wa" id="stickyWa" href="https://wa.me/919999999999" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>WhatsApp</a>
+  <a class="sb-wa" id="stickyWa" href="https://wa.me/919823128398" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>WhatsApp</a>
   <button class="sb-quote" data-open-quote>Free quote</button>
 </div>
 
@@ -1067,13 +1074,13 @@
         <select id="qqWhen" name="when"><option>As soon as possible</option><option>Within 2–4 weeks</option><option>In 1–2 months</option><option>Just exploring</option></select>
       </div>
       <button class="btn btn-primary btn-block" type="submit">Get my free quote <span class="arrow">→</span></button>
-      <p class="form-note">Or <a id="modalWa" href="https://wa.me/919999999999" target="_blank" rel="noopener" style="color:var(--copper-2);font-weight:700">message us on WhatsApp</a> instead.</p>
+      <p class="form-note">Or <a id="modalWa" href="https://wa.me/919823128398" target="_blank" rel="noopener" style="color:var(--copper-2);font-weight:700">message us on WhatsApp</a> instead.</p>
     </form>
     <div class="form-success" id="quickSuccess">
       <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></div>
       <h3>Request received.</h3>
       <p>We will call you within one working day. Want a faster reply? Continue on WhatsApp.</p>
-      <a class="btn btn-wa btn-block" id="quickSuccessWa" href="https://wa.me/919999999999" target="_blank" rel="noopener">Continue on WhatsApp</a>
+      <a class="btn btn-wa btn-block" id="quickSuccessWa" href="https://wa.me/919823128398" target="_blank" rel="noopener">Continue on WhatsApp</a>
     </div>
   </div>
 </div>
@@ -1083,7 +1090,7 @@
     <button class="modal-close" data-close-modal aria-label="Close">✕</button>
     <span class="eyebrow">Share your experience</span>
     <h3 id="rmTitle">Tell us how it went</h3>
-    <p class="modal-sub">Your review appears on the site after a quick check by our team. Want to share photos too? <a id="reviewWa" href="https://wa.me/919999999999" target="_blank" rel="noopener" style="color:var(--copper-2);font-weight:700">Send them on WhatsApp ↗</a></p>
+    <p class="modal-sub">Your review appears on the site after a quick check by our team. Want to share photos too? <a id="reviewWa" href="https://wa.me/919823128398" target="_blank" rel="noopener" style="color:var(--copper-2);font-weight:700">Send them on WhatsApp ↗</a></p>
     <form id="reviewForm" name="review" method="POST" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="review" />
       <input type="hidden" name="rating" id="ratingValue" value="5" />
@@ -1121,6 +1128,13 @@
   <img id="lbImg" alt="" />
   <div class="lb-cap" id="lbCap"></div>
   <button class="lb-next" data-lb-next aria-label="Next photo">›</button>
+</div>
+
+<div class="modal festive-modal" id="festiveModal" role="dialog" aria-modal="true" aria-labelledby="festiveModalTitle">
+  <div class="festive-modal-shell">
+    <button class="festive-modal-close" data-close-modal aria-label="Close">✕</button>
+    <div class="festive-modal-scroll festive" id="festiveModalSlot"></div>
+  </div>
 </div>
 
 <form name="quote" data-netlify="true" netlify-honeypot="bot-field" hidden>
@@ -1606,6 +1620,50 @@
   $$(".modal").forEach((m) => m.addEventListener("click", (e) => { if (e.target === m) closeModal(m); }));
   const openReview = $("#openReviewModal");
   if (openReview) openReview.addEventListener("click", () => { openModal("reviewModal"); track("review_open"); });
+
+  /* ---------- Festive popup (same card as the section at the bottom) ---------- */
+  (function setupFestivePopup() {
+    const modal = document.getElementById("festiveModal");
+    if (!modal) return;
+    const slot = document.getElementById("festiveModalSlot");
+    const source = document.querySelector("#festive .festive-card");
+    if (!slot || !source) return;
+
+    const clone = source.cloneNode(true);
+    clone.classList.remove("reveal");
+    const heading = clone.querySelector("h2");
+    if (heading) heading.id = "festiveModalTitle";
+    slot.appendChild(clone);
+
+    clone.querySelectorAll("[data-open-quote]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        closeModal(modal);
+        openModal("quoteModal", btn.getAttribute("data-interest") || "Custom sofa");
+        track("quote_open", { source: "festive_popup" });
+      });
+    });
+    clone.querySelectorAll('a[target="_blank"]').forEach((a) => {
+      a.addEventListener("click", () => closeModal(modal));
+    });
+
+    let seen = false;
+    try { seen = sessionStorage.getItem("otla-festive-2026") === "1"; } catch (e) { /* private mode */ }
+    if (seen) return;
+
+    function openFestive() {
+      if (document.querySelector(".modal.open")) return;
+      const lb = document.getElementById("lightbox");
+      if (lb && lb.classList.contains("open")) return;
+      if (document.hidden) return;
+      openModal("festiveModal");
+      try { sessionStorage.setItem("otla-festive-2026", "1"); } catch (e) { /* ignore */ }
+      track("festive_popup", { action: "shown" });
+    }
+    if (document.readyState === "complete") setTimeout(openFestive, 1100);
+    else window.addEventListener("load", () => setTimeout(openFestive, 1100), { once: true });
+  })();
+
 
   /* ---------- Review stars ---------- */
   const starsInput = $("#starsInput"), ratingValue = $("#ratingValue");
